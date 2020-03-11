@@ -65,7 +65,7 @@ Approach: 1.Import all the required libraries 2.Read the text from the URL 3.Ass
 CODE:https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachments/Assignment1%20program7%20part1.PNG
 https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachments/Assignment1%20program7part2.PNG
 OUTPUT:https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachments/Assignment1%20program7%20Output.PNG
-![](https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachments/Assignment1%20%20program1%20Output.PNG)
+
 Task-8 Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
 
 Approach: 1.Import all the required packages from libraries 2.Read the dataset from the csv file 3.Before applying the EDA store the quality set in one variable and drop the quality variable and store the data in the another variable. 4.perform linear regression and store the output. 5.Evaluate the performance 6.After applying EDA train the data sets. 7.Count the null values.Handling the missing value.Eliminate the least values from the sets. 8.After perform the linear regression and store the output. 9.Evaluate the performance
