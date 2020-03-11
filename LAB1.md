@@ -52,7 +52,7 @@ OUTPUT:https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachme
 
 Task-6:Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.a. Report which K is the best using the elbow method.b. Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering cleanthe data set with the EDA learned in the class)
 
-Approach: 1.Import all the libraries which are required. 2.Read the dataset from the csv file 3.preprocess the data and plot the graph. 4.Use the elbow methods to know the number of clusters 5.Apply the k-means and silhouette score 6.plot the graph and using using elbow method to title. 7.No.of clusters for label and wcss and show the output.
+Approach: 1.Import all the libraries which are required. 2.Read the dataset from the csv file 3.preprocess the data and plot the graph. 4.Use the elbow methods to know the number of clusters 5.Apply the k-means and silhouette score 6.plot the graph and using using elbow method to title. 7.No.of clusters for label and wcss and show the output.From the graph taking 6 clusters will be a good idea
 
 CODE:https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachments/Assignment1%20program6%20part1.PNG
 https://github.com/Jakkula134/PythonICPs/blob/master/LAB1/Images/attachments/Assignment1%20program6%20part2.PNG
